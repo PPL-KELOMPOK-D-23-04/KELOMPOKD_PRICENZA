@@ -1,0 +1,2 @@
+# KELOMPOKD_PRICENZA
+hi
